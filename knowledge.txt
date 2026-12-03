@@ -1,0 +1,37 @@
+Artificial Intelligence (AI)
+
+Artificial Intelligence is a branch of computer science
+that focuses on creating machines capable of performing
+tasks that normally require human intelligence.
+
+Machine Learning
+
+Machine Learning is a subset of Artificial Intelligence.
+It allows computers to learn patterns from data and
+make predictions without being explicitly programmed.
+
+Deep Learning
+
+Deep Learning is a subset of Machine Learning that uses
+artificial neural networks with multiple layers to learn
+complex patterns from large amounts of data.
+
+Natural Language Processing
+
+Natural Language Processing (NLP) enables computers
+to understand, interpret, and generate human language.
+It is used in chatbots, translation systems, and
+sentiment analysis.
+
+Retrieval Augmented Generation
+
+RAG combines information retrieval with generative AI.
+It retrieves relevant information from external
+documents and provides that information to a language
+model to generate accurate, context-based answers.
+
+Applications of RAG
+
+RAG is used in document question-answering systems,
+customer support chatbots, research assistants,
+and enterprise knowledge management systems.
